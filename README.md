@@ -24,7 +24,7 @@
 ### 🛠️ Languages & Environments
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=kali,linux,python,cpp,bash,git,github,vscode&theme=dark" alt="Languages and Environments" />
+  <img src="https://skillicons.dev/icons?i=kali,linux,python,cpp,java,bash,git,github,vscode&theme=dark" alt="Languages and Environments" />
 </div>
 
 ---
@@ -42,9 +42,3 @@
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=ffffff&text_color=9ca3af&icon_color=38bdf8" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=ffffff&text_color=9ca3af" />
-</div>
